@@ -1,0 +1,17 @@
+{
+  "_comment": "OpenMANET versions this Field Extension build has been run on. Edit as each version is tried on a node. status: tested | testing | broken",
+  "versions": {
+    "1.6.5": {
+      "status": "tested",
+      "detail": "Audited on the OpenMANET 1.6.5 base."
+    },
+    "1.8.0": {
+      "status": "tested",
+      "detail": "Tested on OpenMANET 1.8.0 (Pi 4, HaLow MM6108 SPI)."
+    },
+    "1.8.1": {
+      "status": "tested",
+      "detail": "Tested on OpenMANET 1.8.1 (Pi 4, HaLow MM6108 SPI), Field Extension 1.0.15 and 1.0.16. The upgrade resets the mesh channels (2.4 GHz to 6, HaLow to 42); 1.0.16 puts them back after an update from its web page."
+    }
+  }
+}
